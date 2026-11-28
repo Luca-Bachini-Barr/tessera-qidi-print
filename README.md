@@ -47,5 +47,8 @@ Assistant's Moonraker integration knows. Every reading comes from that integrati
   G-code has `SET_PRINT_STATS_INFO TOTAL_LAYER=[total_layer_count]` (start) and
   `SET_PRINT_STATS_INFO CURRENT_LAYER={layer_num + 1}` (layer change).
 - The time left counts down on the screen every second between Home Assistant's updates.
-- The finish time comes from Moonraker's time left, so it settles after the first few minutes of a print.
+- The time left is the slicer's estimate minus the time printed so far (Moonraker's Slicer Print Time Left
+  Estimate), the same as the printer's own screen. The finish time comes from it. Moonraker's Print Time Left
+  guesses from the progress instead: it follows speed changes, but is far off in the first part of a print. Choose
+  it under **Time left** if you prefer it.
 - The spool's colour on the screen is the colour the QIDI Box reports for that slot.
