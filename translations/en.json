@@ -61,6 +61,7 @@
     "opt_filename": "File name",
     "opt_progress": "Progress",
     "opt_time_left": "Time left",
+    "opt_time_left_hint": "Moonraker's Slicer Print Time Left Estimate: the time the printer's own screen shows. Print Time Left guesses from the progress and is far off early in a print.",
     "opt_duration": "Print duration",
     "opt_current_layer": "Current layer",
     "opt_total_layer": "Total layers",

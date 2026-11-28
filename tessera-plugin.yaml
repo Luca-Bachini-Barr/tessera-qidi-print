@@ -3,7 +3,7 @@
 # temperatures, and on a QIDI Box its filaments, filament changes, warnings and drying. Every sensor comes from the
 # Moonraker integration. Every name, label and hint is a key into translations/<language>.json, part "app".
 id: qidi_print
-version: 0.3.0
+version: 0.3.1
 api: "0.27"
 icon: printer-3d
 maintainer: Luca-Bachini-Barr
@@ -39,7 +39,7 @@ tiles:
       - { id: print_state, kind: entity, domains: [sensor], matches: [print_state, current_print_state], label: opt_print_state, hint: opt_print_state_hint }
       - { id: filename, kind: entity, domains: [sensor], matches: [filename], label: opt_filename }
       - { id: progress, kind: entity, domains: [sensor], matches: [progress], label: opt_progress }
-      - { id: time_left, kind: entity, domains: [sensor], attributes: [unit_of_measurement], matches: [print_time_left], label: opt_time_left }
+      - { id: time_left, kind: entity, domains: [sensor], attributes: [unit_of_measurement], matches: [slicer_print_time_left_estimate], label: opt_time_left, hint: opt_time_left_hint }
       - { id: duration, kind: entity, domains: [sensor], attributes: [unit_of_measurement], matches: [print_duration], label: opt_duration }
       - { id: current_layer, kind: entity, domains: [sensor], matches: [current_layer], label: opt_current_layer }
       - { id: total_layer, kind: entity, domains: [sensor], matches: [total_layer], label: opt_total_layer }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.1 - 2026-11-28
+- **Fill from a device** chooses Moonraker's Slicer Print Time Left Estimate for the time left, the time the
+  printer's own screen shows. Print Time Left guessed from the progress and showed 1 h 53 min while the printer said
+  27 min early in a print. A tile set up before keeps the sensor it has.
+
 ## 0.3.0 - 2026-11-27
 - For every QIDI printer on Moonraker (Q1 Pro, Plus4, Q2, X-Max 3, X-Plus 3...), with or without a Box and a camera.
   Nothing is filled in for one printer any more: **Fill from a device** fills the sensors, the Box and the keys.
